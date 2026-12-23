@@ -1,8 +1,8 @@
 {
   "name": "meeting-mate",
   "displayName": "Meeting Mate",
-  "version": "1.0.0",
-  "description": "Search Meeting Mate recordings, read transcripts and summaries, and turn action items into tasks from a Claude conversation.",
+  "version": "1.0.1",
+  "description": "Search Meeting Mate recordings, read transcripts and summaries, create tasks, and rename or delete recordings from a Claude conversation.",
   "author": {
     "name": "Meeting Mate",
     "url": "https://meetingmateapp.com",
